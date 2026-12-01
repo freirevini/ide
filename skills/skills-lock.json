@@ -1,575 +1,645 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
     "accessibility": {
       "source": "affaan-m/everything-claude-code",
       "sourceType": "github",
       "skillPath": "skills/accessibility/SKILL.md",
-      "computedHash": "e671c9f1bda721f4818ed62984d8471aab33263ed3fc8331c42d51f4b070e407"
+      "computedHash": ""
     },
     "adding-dbt-unit-test": {
       "source": "dbt-labs/dbt-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/dbt/skills/adding-dbt-unit-test/SKILL.md",
-      "computedHash": "f8ce50a6604e31d9b73a57e95ef5f311fde48d04026b67ff09c20a5acd8a2f9f"
+      "computedHash": ""
     },
     "agent-browser": {
       "source": "vercel-labs/agent-browser",
       "sourceType": "github",
       "skillPath": "skills/agent-browser/SKILL.md",
-      "computedHash": "60a9cbe5af176150582c019e16e5d3703a41bb02d88438e881349876120d7944"
+      "computedHash": ""
     },
     "angular-cdk": {
       "source": "oguzhan18/angular-ecosystem-skills",
       "sourceType": "github",
       "skillPath": "skills/angular-cdk/SKILL.md",
-      "computedHash": "aa4d27d602ebfe02b95afd2cafb8be2e1adff0ce25f05ed514f284485fd2e0c6"
+      "computedHash": ""
     },
     "angular-developer": {
       "source": "angular/skills",
       "sourceType": "github",
       "skillPath": "angular-developer/SKILL.md",
-      "computedHash": "06f89c855e544fe306e8e08cae83a667e54fbb81509e8a1e631bff308f268cbd"
+      "computedHash": ""
     },
     "angular-jest": {
       "source": "oguzhan18/angular-ecosystem-skills",
       "sourceType": "github",
       "skillPath": "skills/angular-jest/SKILL.md",
-      "computedHash": "dcef307d67b4a79ab3f2833aaf5f91f06ff1b14026e35451cfcb5f3fed645501"
+      "computedHash": ""
     },
     "angular-material": {
       "source": "angular-sanctuary/angular-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/angular-material/SKILL.md",
-      "computedHash": "0331c926849c43df17ece2fc04daac21e7724ed4e6b41995c8d36a748fa16cde"
+      "computedHash": ""
     },
     "angular-new-app": {
       "source": "angular/skills",
       "sourceType": "github",
       "skillPath": "angular-new-app/SKILL.md",
-      "computedHash": "49bd84ab08bd3498c52f476bed48fbb942dc6dbc0925607e84549adbed34bccf"
+      "computedHash": ""
     },
     "angular-testing": {
       "source": "oguzhan18/angular-ecosystem-skills",
       "sourceType": "github",
       "skillPath": "skills/angular-testing/SKILL.md",
-      "computedHash": "7f3340b2dfd6db8274ad611b3775c5b4b0e4002fc015ca50117335cef6e86cd3"
+      "computedHash": ""
     },
     "apexcharts": {
       "source": "apexcharts/apexcharts-skill",
       "sourceType": "github",
       "skillPath": "SKILL.md",
-      "computedHash": "6bae2f2f6ccc9cb6436bcd5173178be63f83b9393055c3718f3cc40c3ab69c44"
+      "computedHash": ""
     },
     "api-design": {
       "source": "affaan-m/everything-claude-code",
       "sourceType": "github",
       "skillPath": "skills/api-design/SKILL.md",
-      "computedHash": "9b3dda8b2e808315bb308ee7d492dd0f5171f78a169120de1f06613964ef8a5d"
+      "computedHash": ""
     },
     "architecture-decision-records": {
       "source": "affaan-m/everything-claude-code",
       "sourceType": "github",
       "skillPath": "skills/architecture-decision-records/SKILL.md",
-      "computedHash": "3108a62e2d812aad5f1d192281dc79d7c2891234ef179ca97cf79472286f5126"
+      "computedHash": ""
     },
     "auditing-python-security": {
       "source": "wdm0006/python-skills",
       "sourceType": "github",
       "skillPath": "skills/python/security-audit/SKILL.md",
-      "computedHash": "4ee1922fb4ef7b8a42bb8967578684f1623d1f0f575b582da64ea0d3ffbb9d5a"
+      "computedHash": ""
     },
     "better-icons": {
       "source": "better-auth/better-icons",
       "sourceType": "github",
       "skillPath": "skills/SKILL.md",
-      "computedHash": "656a618d6d5d5e9c567253eff57a06bee3be5d4fb983bdc401a46a209c5b76de"
+      "computedHash": ""
     },
     "bigquery-basics": {
       "source": "google/skills",
       "sourceType": "github",
       "skillPath": "skills/cloud/bigquery-basics/SKILL.md",
-      "computedHash": "e891bf45a3ec599a6652170d6d0443369c609f891dca39237627727ab738b983"
+      "computedHash": ""
     },
     "bigquery-bigframes": {
       "source": "google/skills",
       "sourceType": "github",
       "skillPath": "skills/cloud/bigquery-bigframes/SKILL.md",
-      "computedHash": "a81bc07214a96ec6c9b8cdceb0b42e381c95872511d37dafd85adee0d1cd809c"
+      "computedHash": ""
     },
     "bigquery-optimization": {
       "source": "google/skills",
       "sourceType": "github",
       "skillPath": "skills/cloud/bigquery-optimization/SKILL.md",
-      "computedHash": "bb62b2b84b55e0a913f0366ce6a64816954006c1fa20de1a7f97bbdb3af7a715"
+      "computedHash": ""
     },
     "browser-use": {
       "source": "browser-use/browser-use",
       "sourceType": "github",
       "skillPath": "skills/browser-use/SKILL.md",
-      "computedHash": "2ec338a6678e4b285af4781958f7a59ccbfd67485dfa947caec897a412080f6a"
+      "computedHash": ""
     },
     "building-python-clis": {
       "source": "wdm0006/python-skills",
       "sourceType": "github",
       "skillPath": "skills/python/cli-development/SKILL.md",
-      "computedHash": "e649d1b491de68bfa34c57a209888cf194a17ff19328f6dae28acf403a0332e6"
+      "computedHash": ""
     },
     "cloud-run-basics": {
       "source": "google/skills",
       "sourceType": "github",
       "skillPath": "skills/cloud/cloud-run-basics/SKILL.md",
-      "computedHash": "0c1323791e24cc34e977e7b4f41b016863c0faec9dc855a590db402dfb3ab7c5"
+      "computedHash": ""
+    },
+    "codebase-design": {
+      "source": "mattpocock/skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md",
+      "computedHash": "d40f025dc1b0f2020663260f38f2bcb8d6ed3523afb11e5fda624b01238677e8"
     },
     "create-github-action-workflow-specification": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
       "skillPath": "skills/create-github-action-workflow-specification/SKILL.md",
-      "computedHash": "527e6c77d921d58a9d0059aa95d0d14b441d2166f9c20518263048a56ca8fbbb"
+      "computedHash": ""
+    },
+    "create-skill": {
+      "source": "dotnet/skills",
+      "commit": "9eaf7c5a06c28df63e70268ea9c9363c20a7ca04",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/create-skill/SKILL.md",
+      "computedHash": "c459a3f48b1422808af88637cac309aeb511c48455216d7c0a4dd256dd4cec96"
     },
     "cypress-author": {
       "source": "cypress-io/ai-toolkit",
       "sourceType": "github",
       "skillPath": "skills/cypress-author/SKILL.md",
-      "computedHash": "f537b3a2e715270c7600b062bbd35d7035bdcdd0b7ec1134949f391b9d83e103"
+      "computedHash": ""
     },
     "d3-viz": {
       "source": "chrisvoncsefalvay/claude-d3js-skill",
       "sourceType": "github",
       "skillPath": "SKILL.md",
-      "computedHash": "f16b782976ac2df47f91839385b4458944d90f23f109ff32a8f450bbdaf6431d"
+      "computedHash": ""
     },
     "databricks-ai-functions": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-ai-functions/SKILL.md",
-      "computedHash": "db47d0a89e045ac63422954ff4efa0ac46b11925ccadb7df28dcaaea95726eee"
+      "computedHash": ""
     },
     "databricks-aibi-dashboards": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-aibi-dashboards/SKILL.md",
-      "computedHash": "a7599598a4fc210582916255f83ba57094a21c88c3d703d68881142f131adbd0"
+      "computedHash": ""
     },
     "databricks-app-design": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-app-design/SKILL.md",
-      "computedHash": "4f164898f38a7b408a4626fd44c7117e02c1f262c20997c95377c8bb6466f565"
+      "computedHash": ""
     },
     "databricks-apps": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-apps/SKILL.md",
-      "computedHash": "dc18b0ff083105b59247f471735d19eba7774fddc04b73f745de15e61844c4c4"
+      "computedHash": ""
     },
     "databricks-apps-python": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-apps-python/SKILL.md",
-      "computedHash": "8544aa20c8e4c0e3cc11d6d9384e286c91f96306cd825867922a9f7ac86107e6"
+      "computedHash": ""
     },
     "databricks-core": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-core/SKILL.md",
-      "computedHash": "cd10791ad13c4f197bbc739964aaeac4b271d3b8aa0014ff086c6ba425e150eb"
+      "computedHash": ""
     },
     "databricks-dabs": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-dabs/SKILL.md",
-      "computedHash": "87df29eadccdee2e3d8d62de62b8012d46ce6082d8a7df3c834223555d30a192"
+      "computedHash": ""
     },
     "databricks-data-discovery": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-data-discovery/SKILL.md",
-      "computedHash": "267c1a463a8756f03fee3b09e115327176097f3628d19d713bbdc547b89a3536"
+      "computedHash": ""
     },
     "databricks-dbsql": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-dbsql/SKILL.md",
-      "computedHash": "0cbd6e835f4180c52d47556dc092d22c702b537b831408aab705f12248ac0793"
+      "computedHash": ""
     },
     "databricks-docs": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-docs/SKILL.md",
-      "computedHash": "3fe1bf494746dc9ed3dfac77116b5d2c6660090d86076662aab12971a46a9ed0"
+      "computedHash": ""
     },
     "databricks-execution-compute": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-execution-compute/SKILL.md",
-      "computedHash": "0ee21fd298206356b3543ab8500206f242ac23a59ca5f916c8ceb62065aacd44"
+      "computedHash": ""
     },
     "databricks-jobs": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-jobs/SKILL.md",
-      "computedHash": "fe47a0f099bb1c20300276d10c855b57cecf6842e2c351dcee72b8048e099af8"
+      "computedHash": ""
     },
     "databricks-lakebase": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-lakebase/SKILL.md",
-      "computedHash": "d6c85c0c8bd797719293b690f1d846024dd93e47deb1c7b0786c78194dd31760"
+      "computedHash": ""
     },
     "databricks-metric-views": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-metric-views/SKILL.md",
-      "computedHash": "13552cb8dda52e239a6014a6a743db0794fd0670b3521f0250a9b18e578b44e8"
+      "computedHash": ""
     },
     "databricks-pipelines": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-pipelines/SKILL.md",
-      "computedHash": "0215764f39e685e85c9d390893eef2cdfa569efe3b29692891627b4213fedea3"
+      "computedHash": ""
     },
     "databricks-python-sdk": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-python-sdk/SKILL.md",
-      "computedHash": "384563a152bbda4fde7a015381c4110564c68c14e5eb4b0e2af12e41ae41e448"
+      "computedHash": ""
     },
     "databricks-serverless": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-serverless/SKILL.md",
-      "computedHash": "848e871185733101aaf1ca98e5cda8568b2c3d1e8b70d604d7ea01244e54ed36"
+      "computedHash": ""
     },
     "databricks-serverless-migration": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-serverless-migration/SKILL.md",
-      "computedHash": "e284b4577cf219a249d9a65acebb311fea1c15276e3047931d44dfeb7cafa786"
+      "computedHash": ""
     },
     "databricks-setup-local": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-setup-local/SKILL.md",
-      "computedHash": "6c98a293333e7db665f3b18bcb366c4633dad870ed1b229ba31899e876b8a788"
+      "computedHash": ""
     },
     "databricks-spark-structured-streaming": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-spark-structured-streaming/SKILL.md",
-      "computedHash": "265ce1796cffa4a31429d3e06a7676ab80e32ca1debd52edbfe635740d0d921b"
+      "computedHash": ""
     },
     "databricks-unity-catalog": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/databricks-unity-catalog/SKILL.md",
-      "computedHash": "a41b3f6e140d304dc0acd5f7c43c7a0237d0f7ebf895bcea0861ee8d30e76f4f"
+      "computedHash": ""
     },
     "design-system": {
       "source": "affaan-m/everything-claude-code",
       "sourceType": "github",
       "skillPath": "skills/design-system/SKILL.md",
-      "computedHash": "e94439a0e2704d3802c2c5b393444a65afd2a5e0f2b0809e5ec9189452f4734b"
+      "computedHash": ""
     },
     "developing-with-streamlit": {
       "source": "streamlit/agent-skills",
       "sourceType": "github",
       "skillPath": "developing-with-streamlit/SKILL.md",
-      "computedHash": "9f8006c37398b5c6a27043bdfe3a25d4aafdfb53413618c88d2c978932f9d08e"
+      "computedHash": ""
     },
     "docker-patterns": {
       "source": "affaan-m/everything-claude-code",
       "sourceType": "github",
       "skillPath": "skills/docker-patterns/SKILL.md",
-      "computedHash": "2518afd6ae1e1b91d7f8d2f8d9b7145fb08ec640b9624e3dffc0a21289417245"
+      "computedHash": ""
     },
     "documentation-writer": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
       "skillPath": "skills/documentation-writer/SKILL.md",
-      "computedHash": "ee53d65b163cd7eb953a930c95841cfe398cc2c0bd24c06508bbaa07c432be35"
+      "computedHash": ""
+    },
+    "domain-modeling": {
+      "source": "mattpocock/skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "computedHash": "ac7f5e4da794edf7939deeef09bce56c3e5d24de32d63c04eea2b8adb8b05880"
     },
     "e2e-testing": {
       "source": "affaan-m/everything-claude-code",
       "sourceType": "github",
       "skillPath": "skills/e2e-testing/SKILL.md",
-      "computedHash": "ae1a9cb885532edccb80682df28f269ada8bda86deedd00b282a82b03e011b2e"
+      "computedHash": ""
     },
     "echarts": {
       "source": "sentimony/skills",
       "sourceType": "github",
       "skillPath": "skills/echarts/SKILL.md",
-      "computedHash": "70bde6815cfe88074e4c1a358be1e71aefded476c3323cb3b5fc1c85bc0a3ca2"
+      "computedHash": ""
     },
     "frontend-design": {
       "source": "anthropics/skills",
       "sourceType": "github",
       "skillPath": "skills/frontend-design/SKILL.md",
-      "computedHash": "89496d5dd00f4810205f351759594fc2742bf8eea85a2f2b2d1de59f4bd91576"
+      "computedHash": ""
     },
     "gemini-api": {
       "source": "google/skills",
       "sourceType": "github",
       "skillPath": "skills/cloud/gemini-api/SKILL.md",
-      "computedHash": "48cfd11e898d787c53a7d0423f0482facd15212ebcdd07f98e4f50bc50181973"
+      "computedHash": ""
     },
     "github-actions-efficiency": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
       "skillPath": "skills/github-actions-efficiency/SKILL.md",
-      "computedHash": "92628da7f3eb2ae5625168f31587712a3cd77ac9ba5a23ffc24e86fd12c4408c"
+      "computedHash": ""
     },
     "google-agents-cli-adk-code": {
       "source": "google/agents-cli",
       "sourceType": "github",
       "skillPath": "skills/google-agents-cli-adk-code/SKILL.md",
-      "computedHash": "6fc2361ed7e5371545daa05ca843163d68d2be53663536a10a4f7b9a46b4191b"
+      "computedHash": ""
     },
     "google-cloud-recipe-auth": {
       "source": "google/skills",
       "sourceType": "github",
       "skillPath": "skills/cloud/google-cloud-recipe-auth/SKILL.md",
-      "computedHash": "19668b1d6b8d524562fb111be7e9d71e274c93f9f7decd17a820ed7ce96929ba"
+      "computedHash": ""
     },
     "google-cloud-storage-basics": {
       "source": "google/skills",
       "sourceType": "github",
       "skillPath": "skills/cloud/google-cloud-storage-basics/SKILL.md",
-      "computedHash": "a0af786d950a9783045e84ce11f59ae180fb0f96dc1519cb25597ded6568d2d1"
+      "computedHash": ""
+    },
+    "grill-me": {
+      "source": "mattpocock/skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9"
+    },
+    "grill-with-docs": {
+      "source": "mattpocock/skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "computedHash": "02e258f41d210f9b2e7cce9faf62b3c59e8fcebe5d2736369c3cd07d471324f8"
+    },
+    "grilling": {
+      "source": "mattpocock/skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "computedHash": "485451958784497cd4c4dbea13cb5bbb579da58fac0d0e45f3bcb310fab68ac7"
     },
     "helm-chart-scaffolding": {
       "source": "wshobson/agents",
       "sourceType": "github",
       "skillPath": "plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md",
-      "computedHash": "d37f4bee4daa0c969ce9912054b46b04164d57ecd0e1d958e6dfb2e5aec16503"
+      "computedHash": ""
     },
     "image-to-ui": {
       "source": "uizze/uizze",
       "sourceType": "github",
       "skillPath": "skills/image-to-ui/SKILL.md",
-      "computedHash": "e70577db48a840192978307d0258790289bc6bd8c604f9ce4be3d9bbd158cb0d"
+      "computedHash": ""
+    },
+    "improve-codebase-architecture": {
+      "source": "mattpocock/skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "computedHash": "f0820b18426a7d9a6c823a890988ba0ac70bf0fd596d30d7ef07c88558728c23"
     },
     "improving-python-code-quality": {
       "source": "wdm0006/python-skills",
       "sourceType": "github",
       "skillPath": "skills/python/code-quality/SKILL.md",
-      "computedHash": "08aad62d8897bc6ff5790e0d2cb5bb57cecc5b08bb1147800bfbf150be3ecab9"
+      "computedHash": ""
     },
     "jenkins-pipeline": {
       "source": "aj-geddes/useful-ai-prompts",
       "sourceType": "github",
       "skillPath": "skills/jenkins-pipeline/SKILL.md",
-      "computedHash": "c7489ef3c9b0d49f702f5200fee648ee2fb7a873d4ec600a0325faefe7aa7002"
+      "computedHash": ""
     },
     "legacy-modernizer": {
       "source": "jeffallan/claude-skills",
       "sourceType": "github",
       "skillPath": "skills/legacy-modernizer/SKILL.md",
-      "computedHash": "ad8e271392e4418899a86d59c5c56d1cf1b2728e782a720479dbd36c6da7b595"
+      "computedHash": ""
     },
     "managed-airflow-dag-authoring": {
       "source": "google/skills",
       "sourceType": "github",
       "skillPath": "skills/cloud/managed-airflow-dag-authoring/SKILL.md",
-      "computedHash": "ac657474717f58e394847c79b5c9138b3b1977b80c0cca010dc705f599dedb6a"
+      "computedHash": ""
     },
     "multi-stage-dockerfile": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
       "skillPath": "skills/multi-stage-dockerfile/SKILL.md",
-      "computedHash": "698bf93a84dae18fd7bd0b1d35c21427307fde78fbdf4624be9726f5f98189ca"
+      "computedHash": ""
     },
     "openapi-to-application-code": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
       "skillPath": "skills/openapi-to-application-code/SKILL.md",
-      "computedHash": "d98883f9f1f65b658c09af4a7d51eb31847e3302d4ebcc32b32cc8e4dcbe59c2"
+      "computedHash": ""
     },
     "optimizing-python-performance": {
       "source": "wdm0006/python-skills",
       "sourceType": "github",
       "skillPath": "skills/python/performance/SKILL.md",
-      "computedHash": "35ebd9fc0b5217aa1e64f3679cbf81637911ddc2d450d4f864086285a6e0e096"
+      "computedHash": ""
     },
     "pandas-pro": {
       "source": "jeffallan/claude-skills",
       "sourceType": "github",
       "skillPath": "skills/pandas-pro/SKILL.md",
-      "computedHash": "073727d160612654f508ec7f5fdba12c2615c9a3091f10ec2d204efe90864e16"
+      "computedHash": ""
     },
     "plotly": {
       "source": "davila7/claude-code-templates",
       "sourceType": "github",
       "skillPath": "cli-tool/components/skills/scientific/plotly/SKILL.md",
-      "computedHash": "c1659137bafbc9e5667a6a34b9de795ee5e33b9b5e014e6cbe7372bd2caa9945"
+      "computedHash": ""
     },
     "polars": {
       "source": "davila7/claude-code-templates",
       "sourceType": "github",
       "skillPath": "cli-tool/components/skills/scientific/polars/SKILL.md",
-      "computedHash": "b703c1b4711369853ee437f32202e6d42c9b8d752c3e0b25bf033a34b9c437e7"
+      "computedHash": ""
     },
     "pyspark-etl": {
       "source": "mindrally/skills",
       "sourceType": "github",
       "skillPath": "pyspark-etl/SKILL.md",
-      "computedHash": "9133fa506139eebca6ee81b1d955fdf27f552df7e65c2bce13c890636aa337f8"
+      "computedHash": ""
     },
     "python-modern-python": {
       "source": "martinffx/python-skills",
       "sourceType": "github",
       "skillPath": "skills/python-modern-python/SKILL.md",
-      "computedHash": "5f638284272959e97533776b4a456a0dbab863693ecfe3a4715795a468ea9717"
+      "computedHash": ""
     },
     "python-sqlalchemy": {
       "source": "martinffx/python-skills",
       "sourceType": "github",
       "skillPath": "skills/python-sqlalchemy/SKILL.md",
-      "computedHash": "2b87cea95457cdfb2c700ace131a2f986a9243baa94acd5a603ebb6eeddd3688"
+      "computedHash": ""
+    },
+    "requirements-clarity": {
+      "source": "softaworks/agent-toolkit",
+      "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+      "sourceType": "github",
+      "skillPath": "skills/requirements-clarity/SKILL.md",
+      "computedHash": "7061c61cc747a3ac257d808c6e82f37e92caa1ef4b25fde310f286b1c4fc7626"
     },
     "ruff-recursive-fix": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
       "skillPath": "skills/ruff-recursive-fix/SKILL.md",
-      "computedHash": "a6f4b355dd277d24f9ea95cb0f6f181fb4fc77fa8080d1e4f649af21d2095f2a"
+      "computedHash": ""
     },
     "running-dbt-commands": {
       "source": "dbt-labs/dbt-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/dbt/skills/running-dbt-commands/SKILL.md",
-      "computedHash": "d5fd3d0958a5c647ee0235d244cea7c7ce0ffe05b4d51d560f52196f65b6820f"
+      "computedHash": ""
     },
     "rxjs": {
       "source": "oguzhan18/angular-ecosystem-skills",
       "sourceType": "github",
       "skillPath": "skills/rxjs/SKILL.md",
-      "computedHash": "69687b5e390686d093b470016fe2200e6e0e4be750aaf219cae8722c49e04187"
+      "computedHash": ""
     },
     "scss-best-practices": {
       "source": "mindrally/skills",
       "sourceType": "github",
       "skillPath": "scss-best-practices/SKILL.md",
-      "computedHash": "20314b9f6c794d88e07f24e8d24aac2809d48151b44bd8f9c8c82644ca63e2eb"
+      "computedHash": ""
     },
     "secret-scanning": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
       "skillPath": "skills/secret-scanning/SKILL.md",
-      "computedHash": "cc7de79bee80775578227a370637d0a83aa0f2cbec28374058899859261d2081"
+      "computedHash": ""
     },
     "security-review": {
       "source": "affaan-m/everything-claude-code",
       "sourceType": "github",
       "skillPath": "skills/security-review/SKILL.md",
-      "computedHash": "9814020fb226bff5a25c01f6862be0ca2853187230e25bb092689b8ec3a23759"
+      "computedHash": ""
     },
     "setting-up-python-libraries": {
       "source": "wdm0006/python-skills",
       "sourceType": "github",
       "skillPath": "skills/python/project-setup/SKILL.md",
-      "computedHash": "e57d863ae81812904ad9aa3e543da56f297c79a13bd7d075574b86a71c983a39"
+      "computedHash": ""
+    },
+    "setup-matt-pocock-skills": {
+      "source": "mattpocock/skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "computedHash": "250dfb7ffcadc1e860f3fb5a9b33772a906e8ed6f95a0ce601b1e8ecbe05a306"
     },
     "skill-creator": {
       "source": "anthropics/skills",
       "sourceType": "github",
       "skillPath": "skills/skill-creator/SKILL.md",
-      "computedHash": "5ea13a6d9f0d4bb694405d79acd00cadec0d21bb138c4dd10fcf3c500cb835c2"
+      "computedHash": ""
     },
     "spark-engineer": {
       "source": "jeffallan/claude-skills",
       "sourceType": "github",
       "skillPath": "skills/spark-engineer/SKILL.md",
-      "computedHash": "2e14904be758b9fae455fafd47ee746ab808cd939bf1563fa2ef1b259296372a"
+      "computedHash": ""
     },
     "spark-python-data-source": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "skillPath": "experimental/spark-python-data-source/SKILL.md",
-      "computedHash": "7f23859642f7b1a0b8749afe5f08ea6b834987781acb4da7e2ee845848bc09de"
+      "computedHash": ""
     },
     "systematic-debugging": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/systematic-debugging/SKILL.md",
-      "computedHash": "b7b6e98c3bffe371893bdb69845ec61124a65b6a96313dc8d6a2bce4437b13eb"
+      "computedHash": ""
     },
     "test-driven-development": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/test-driven-development/SKILL.md",
-      "computedHash": "3cfe4ebb6fa7288f668d87880d279c8e48f7a92b63415e296857060f5ce22e05"
+      "computedHash": ""
     },
     "testing-python-libraries": {
       "source": "wdm0006/python-skills",
       "sourceType": "github",
       "skillPath": "skills/python/testing-strategy/SKILL.md",
-      "computedHash": "55604dbdf085cee6701db4bba9f1a59aa82a9acbfa67d640dfd069e52fee711e"
+      "computedHash": ""
+    },
+    "triage": {
+      "source": "mattpocock/skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/triage/SKILL.md",
+      "computedHash": "4342a07c9ebe0696713ec93a883c46e56503a587a34d824fabab5ca61e3bdfbb"
     },
     "ui-ux-pro-max": {
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
-      "computedHash": "78221da9cfda8bf37a1c0cf5f51c52cfd69baabd49405b5731cdd1d1b421e5dd"
+      "computedHash": ""
     },
     "using-dbt-for-analytics-engineering": {
       "source": "dbt-labs/dbt-agent-skills",
       "sourceType": "github",
       "skillPath": "skills/dbt/skills/using-dbt-for-analytics-engineering/SKILL.md",
-      "computedHash": "59a854e12cce06d476279f3664e1913564666c3187842b3f7a99fabd987e14fa"
+      "computedHash": ""
     },
     "verification-before-completion": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/verification-before-completion/SKILL.md",
-      "computedHash": "b529822bdac4b197b180fe12225cff86b930b65910435103c10622df7f041651"
+      "computedHash": ""
     },
     "web-design-guidelines": {
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "computedHash": "a6a44d5498f7e8f68289902f3dedfc6f38ae0cee1e96527c80724cf27f727c2a"
+      "computedHash": ""
     },
     "web-design-reviewer": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
       "skillPath": "skills/web-design-reviewer/SKILL.md",
-      "computedHash": "10c6fad8b4f01dbeae969009d81d6c306c8a96d56077cad9bfe2a73a38f5dcbe"
+      "computedHash": ""
     },
     "webapp-testing": {
       "source": "anthropics/skills",
       "sourceType": "github",
       "skillPath": "skills/webapp-testing/SKILL.md",
-      "computedHash": "ad5b1fc52807e9afa4635e59218a026b164dc58b6c3f41b0f7c644dcd6ccf572"
+      "computedHash": ""
     },
     "writing-for-agents": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
-      "computedHash": "95da47fc97af998e85b7d7e6d57b3ac76727c1e290cfe9ea09005aacb826959f"
+      "computedHash": ""
     },
     "writing-guidelines": {
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/writing-guidelines/SKILL.md",
-      "computedHash": "e90462d4f801d823603b12c345ad0ff91a7489415274432681d21c7129123c26"
+      "computedHash": ""
     },
     "writing-plans": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/writing-plans/SKILL.md",
-      "computedHash": "c2647b5bf067be353a893e5a39a632cbbeb7ad81e61fa5ae227ece5490029073"
+      "computedHash": ""
     },
     "writing-skills": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/writing-skills/SKILL.md",
-      "computedHash": "5dfeb4768effae27e94cc7ce27420f461a09fbca4c6e3846cf7acb1765d5d3d7"
+      "computedHash": ""
     },
     "xlsx-manipulation": {
       "source": "claude-office-skills/skills",
       "sourceType": "github",
       "skillPath": "xlsx-manipulation/SKILL.md",
-      "computedHash": "8ff345006ea94c56d09b9ee2324b14be93050ce164370e2c89cacbb6ca0c539e"
+      "computedHash": ""
     }
   }
 }

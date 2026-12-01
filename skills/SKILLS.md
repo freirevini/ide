@@ -10,7 +10,7 @@ Este arquivo é mantido à mão. `SKILLS.txt` continua sendo a fonte gerada e
 verificada (`python3 skills/scripts/skills-index.py --check`); ao criar, mudar
 ou remover uma skill, atualize os dois.
 
-**Total: 127 skills** (32 próprias, 95 de terceiros). Atualizado em 2026-11-04 (skills de terceiros sincronizadas com o upstream).
+**Total: 137 skills** (32 próprias, 105 de terceiros). Atualizado em 2026-12-01 (10 skills de terceiros: família `grilling` e skills de engenharia do mattpocock, `requirements-clarity`, `create-skill`).
 
 ## Sumário
 
@@ -48,6 +48,12 @@ com qualquer IA de código.
 | `writing-guidelines` | vercel-labs/agent-skills | Revisa documentação/prosa quanto à conformidade com as Writing Guidelines. | "revisa minha documentação", "verifica o estilo de escrita", "audita a prosa", "revisa voz e tom dos docs", "confere essa página com o manual de escrita". |
 | `architecture-decision-records` | affaan-m/everything-claude-code | Captura decisões de arquitetura tomadas durante a sessão como ADRs estruturados: detecta o momento da decisão, registra contexto, alternativas e justificativa, e mantém o log de ADRs. | Decisão de arquitetura, troca de biblioteca, mudança de padrão; projetos com pasta `docs/decisoes/` e numeração de ADR. |
 | `documentation-writer` | github/awesome-copilot | Escritor técnico guiado pelo framework Diátaxis (tutorial, guia, referência, explicação). | Criar ou reorganizar `docs/`: fichas, guias de implementação, glossário, referência de API. |
+| `grilling` | mattpocock/skills | Sabatina o usuário sobre plano, decisão ou ideia em rodadas: mapeia a árvore de decisões e faz todas as perguntas da fronteira numeradas, cada uma com resposta recomendada; fatos o agente busca sozinho, decisões ficam com o usuário. | "me questiona", "me sabatina", "testa meu plano", "pressiona essa ideia", "grill me". Pedido de feature vago que precisa virar PRD fica com `requirements-clarity`. |
+| `grill-me` | mattpocock/skills | Atalho manual que chama `grilling`. | Só por comando explícito: `/grill-me`. |
+| `grill-with-docs` | mattpocock/skills | Atalho manual que combina `grilling` e `domain-modeling`: sabatina o design e grava glossário e ADRs durante a conversa. | Só por comando explícito: `/grill-with-docs`. |
+| `domain-modeling` | mattpocock/skills | Constrói e afia o modelo de domínio durante o design: confronta termos com o `GLOSSARY.md`, inventa cenários de borda, confere com o código e registra termos e ADRs (ADR só quando a decisão é difícil de reverter, surpreendente e fruto de trade-off real). | "glossário", "termos do domínio", "registrar ADR", "decisão de arquitetura"; ao discutir a terminologia do código. |
+| `requirements-clarity` | softaworks/agent-toolkit | Transforma pedido de feature vago em PRD acionável em `docs/prds/` por rodadas de esclarecimento pontuadas (0-100, para em 90), com checagens YAGNI e KISS. | "esclarecer requisitos", "requisito vago", "gerar PRD", "especificar feature"; feature de mais de 2 dias ou com coordenação entre times. Testar plano ou decisão já existente fica com `grilling`. |
+| `setup-matt-pocock-skills` | mattpocock/skills | Configura o repositório para as skills de engenharia do mattpocock: issue tracker, vocabulário de labels de triagem e layout dos docs de domínio (`GLOSSARY.md`, `docs/adr/`). | Só por comando explícito, uma vez por repositório, antes do primeiro `/triage`. |
 
 ## 2. Qualidade, verificação e depuração
 
@@ -69,6 +75,8 @@ Disciplina de código, provas de funcionamento, testes e investigação de bugs.
 | `eval-rubric` (1.0.0) | própria | Pontua um entregável produzido por IA (código gerado, PR, documento, saída de pipeline, execução de agente) contra uma rubrica ponderada em que cada ponto traz prova (arquivo:linha ou saída de comando). | "avalie o resultado", "dê uma nota", "pontue o projeto gerado", "qual modelo foi melhor", A/B de prompts ou modelos. Não é para revisar código escrito por humano. |
 | `llm-in-tests` (1.0.0) | própria | Torna testável e barato de testar um sistema que chama LLM (classificação, extração, geração, agentes, RAG), para qualquer provedor e linguagem. | "testar o pipeline com LLM", "como testar a chamada do modelo", "teste intermitente por causa da IA", "mockar o Gemini/OpenAI", "montar um golden set", "o prompt mudou, o que quebrou". |
 | `calculos-python` | própria | Revisa cálculos numéricos quanto à integridade de arredondamento decimal entre Python, PySpark/Databricks, BigQuery e Excel. | Revisar, validar ou depurar cálculos (divisão, tendência, médias simples e ponderadas, médias aparadas, derivação subtrativa, multiplicação percentual) em que diferenças de arredondamento entre etapas mudam o resultado. Inclui armadilhas do Spark: precisão de `Decimal` em multiplicação/divisão, mistura `Decimal` com `double`, soma de `double` não determinística, `round` vs `bround`. |
+| `codebase-design` | mattpocock/skills | Vocabulário compartilhado para módulos profundos (módulo, interface, profundidade, seam, adapter, alavancagem, localidade) e princípios como o teste da deleção e "a interface é a superfície de teste". | "módulo profundo", "interface do módulo", "onde colocar a seam", "deixar testável"; quando outra skill precisa desse vocabulário. |
+| `improve-codebase-architecture` | mattpocock/skills | Procura oportunidades de aprofundar módulos, priorizando as áreas com mudanças recentes; apresenta as candidatas num relatório HTML com diagramas antes/depois e sabatina a escolhida. | Só por comando explícito: `/improve-codebase-architecture`. |
 
 ## 3. Tickets, releases e manutenção
 
@@ -90,6 +98,7 @@ Ciclo de PRs e issues, auditoria pós-merge, dependências, versões, sistemas l
 | `jenkins-pipeline` | aj-geddes/useful-ai-prompts | Constrói pipelines Jenkins declarativos e scripted com stages, agents, parâmetros e plugins; multi-branch e automação de deploy. | Esteira Jenkins (`develop`, `release/*`, tag com aprovação); Jenkinsfile novo ou revisão. |
 | `helm-chart-scaffolding` | wshobson/agents | Desenha, organiza e gerencia Helm charts para templating e empacotamento de aplicações Kubernetes com configuração reutilizável. | Criar chart, empacotar app para Kubernetes, deploy templatizado por ambiente (DES/UAT/PRD). |
 | `legacy-modernizer` (1.1.0) | jeffallan/claude-skills | Desenha estratégias de migração incremental, identifica fronteiras de serviço, produz mapas de dependência, roteiros de migração e fachadas de API para bases antigas. | Modernizar sistemas legados, aplicar strangler fig ou branch by abstraction, decompor monólitos, atualizar frameworks ou linguagens, reduzir dívida técnica sem parar o negócio. |
+| `triage` | mattpocock/skills | Move issues e PRs externos por uma máquina de estados de triagem (categoria + estado), verifica a alegação, sabatina quando falta detalhe e escreve briefs prontos para agente. | Só por comando explícito: `/triage`; requer `setup-matt-pocock-skills` antes. |
 
 ## 4. Python
 
@@ -212,3 +221,4 @@ Angular, gráficos, apps Streamlit, Databricks Apps e dashboards AI/BI, e design
 | Skill (versão) | Origem | Objetivo | Quando usar |
 |---|---|---|---|
 | `skill-creator` | anthropics/skills | Cria skills novas, modifica e melhora skills existentes, e mede desempenho com evals, benchmark com análise de variância e otimização da `description` para melhorar o gatilho. Inclui visualizador local de resultados de eval. | Criar skill do zero, editar ou otimizar uma existente, rodar evals, medir variância, melhorar precisão de acionamento. |
+| `create-skill` | dotnet/skills | Cria o esqueleto de uma skill nova seguindo a especificação Agent Skills: description como roteador, conteúdo que agrega sobre o modelo base, estrutura de pastas e checklist de validação; passos próprios do repositório dotnet/skills marcados como condicionais. | "criar skill", "nova skill", "escrever SKILL.md", "description da skill". Editar skill existente fica fora. |

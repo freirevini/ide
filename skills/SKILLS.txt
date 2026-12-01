@@ -2,7 +2,7 @@ SKILLS.txt - índice das skills desta pasta (GERADO; não edite à mão)
 Regenerar: python3 skills/scripts/skills-index.py   Conferir: python3 skills/scripts/skills-index.py --check
 Fonte: frontmatter (name, description, metadata.version) de cada skills/<nome>/SKILL.md.
 Objetivo = primeira frase da description. Contexto = trecho "Use quando / Use when / Triggers" resumido.
-Skills: 127
+Skills: 137
 
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | nome skill (versão)      | objetivo                                                 | contexto para ser utilizada (resumido)                       |
@@ -127,6 +127,13 @@ Skills: 127
 |                          |                                                          | (jobs), or handle always-on pull-based background processing |
 |                          |                                                          | (worker pools).                                              |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| codebase-design          | Shared vocabulary for designing deep modules.            | Use when the user wants to design or improve a module's      |
+|                          |                                                          | interface, find deepening opportunities, decide where a seam |
+|                          |                                                          | goes, make code more testable or AI-navigable, or when       |
+|                          |                                                          | another skill needs the deep-module vocabulary (PT: "módulo  |
+|                          |                                                          | profundo", "interface do módulo", "onde colocar a seam",     |
+|                          |                                                          | "deixar testável").                                          |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | codemap (1.0.0)          | Builds and refreshes a hierarchical map of an unfamiliar | Use when asked to "map this codebase", "create a codemap",   |
 |                          | repository for any AI and any stack, only on explicit    | "document the architecture for agents", "refresh the         |
 |                          | request because it is expensive.                         | codemap", "mapear o repositório", "cria o codemap",          |
@@ -157,6 +164,13 @@ Skills: 127
 | create-github-action-    | Create a formal specification for an existing GitHub     | Create a formal specification for an existing GitHub Actions |
 | workflow-specification   | Actions CI/CD workflow, optimized for AI consumption and | CI/CD workflow, optimized for AI consumption and workflow    |
 |                          | workflow maintenance.                                    | maintenance.                                                 |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| create-skill             | Scaffolds new agent skills that follow the Agent Skills  | Use when creating a new skill, generating SKILL.md files,    |
+|                          | specification, with extra conventions when working       | writing a skill description that the runtime will actually   |
+|                          | inside the dotnet/skills repository.                     | route to, or setting up skill directory structures. Handles  |
+|                          |                                                          | frontmatter generation, section templates, and validation    |
+|                          |                                                          | guidance (PT: "criar skill", "nova skill", "escrever         |
+|                          |                                                          | SKILL.md", "description da ...                               |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | cypress-author (1.0.1)   | Creates, updates, and fixes Cypress tests (E2E/end-to-   | Use when the user asks to create tests, add tests, write     |
 |                          | end and component tests).                                | tests, update tests, test this file/component, new spec, or  |
@@ -334,6 +348,11 @@ Skills: 127
 |                          |                                                          | structure of the Diátaxis technical documentation authoring  |
 |                          |                                                          | framework.                                                   |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| domain-modeling          | Build and sharpen a project's domain model.              | Use when discussing codebase terminology, writing or editing |
+|                          |                                                          | a GLOSSARY.md, or recording or editing an ADR (PT:           |
+|                          |                                                          | "glossário", "termos do domínio", "registrar ADR", "decisão  |
+|                          |                                                          | de arquitetura").                                            |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | e2e-testing              | Playwright E2E testing patterns, Page Object Model,      | Use when writing Playwright tests, structuring page objects, |
 |                          | configuration, CI/CD integration, artifact management,   | or fixing flaky E2E runs in CI.                              |
 |                          | and flaky test strategies.                               |                                                              |
@@ -395,12 +414,27 @@ Skills: 127
 |                          |                                                          | control access (IAM, ACLs, public access prevention), set    |
 |                          |                                                          | storage classes (Standard ...                                |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| grill-me                 | A relentless interview to sharpen a plan or design.      | A relentless interview to sharpen a plan or design.          |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| grill-with-docs          | A relentless interview to sharpen a plan or design,      | A relentless interview to sharpen a plan or design, which    |
+|                          | which also creates docs (ADR's and glossary) as we go.   | also creates docs (ADR's and glossary) as we go.             |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| grilling                 | Grill the user relentlessly about a plan, decision, or   | Use when the user wants to stress-test their thinking, or    |
+|                          | idea.                                                    | uses any 'grill' trigger phrases (PT: "me questiona", "me    |
+|                          |                                                          | sabatina", "testa meu plano", "pressiona essa ideia"). To    |
+|                          |                                                          | turn a vague feature request into a PRD, use requirements-   |
+|                          |                                                          | clarity instead.                                             |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | helm-chart-scaffolding   | Design, organize, and manage Helm charts for templating  | Use when creating Helm charts, packaging Kubernetes          |
 |                          | and packaging Kubernetes applications with reusable      | applications, or implementing templated deployments.         |
 |                          | configurations.                                          |                                                              |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | image-to-ui (1.0.0)      | Recreate an image, screenshot, or mockup as a 1:1 UI     | Match the reference rather than redesigning it, then render  |
 |                          | implementation.                                          | and compare the result to correct visible differences.       |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| improve-codebase-        | Scan a codebase for deepening opportunities, present     | Scan a codebase for deepening opportunities, present them as |
+| architecture             | them as a visual HTML report, then grill through         | a visual HTML report, then grill through whichever one you   |
+|                          | whichever one you pick.                                  | pick.                                                        |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | improving-python-code-   | Improves Python library code quality through ruff        | Use when reviewing code for quality issues, adding type      |
 | quality                  | linting, mypy type checking, Pythonic idioms, and        | hints, configuring static analysis tools, or refactoring     |
@@ -517,6 +551,13 @@ Skills: 127
 |                          |                                                          | or merging tickets (that is `ticket-resolution`), not for    |
 |                          |                                                          | auditing a batch on its ...                                  |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| requirements-clarity     | Turn a vague feature request into an actionable PRD in   | Use when requirements are unclear, features are complex (>2  |
+|                          | docs/prds/ through scored clarification rounds (0-100,   | days), or involve cross-team coordination. Ask two core      |
+|                          | stop at 90) before implementation.                       | questions - Why? (YAGNI check) and Simpler? (KISS check) -   |
+|                          |                                                          | to ensure clarity before coding (PT: "esclarecer             |
+|                          |                                                          | requisitos", "requisito vago", "gerar PRD", "especificar     |
+|                          |                                                          | feature"). To stress-test an existing ...                    |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | ruff-recursive-fix       | Run Ruff checks with optional scope and rule overrides,  | Run Ruff checks with optional scope and rule overrides,      |
 |                          | apply safe and unsafe autofixes iteratively, review each | apply safe and unsafe autofixes iteratively, review each     |
 |                          | change, and resolve remaining findings with targeted     | change, and resolve remaining findings with targeted edits   |
@@ -566,6 +607,10 @@ Skills: 127
 | setting-up-python-       | Sets up professional Python library projects with modern | Use when creating new Python libraries, modernizing existing |
 | libraries                | tooling (pyproject.toml, uv, ruff, pytest, pre-commit,   | projects to pyproject.toml, configuring linting/testing/CI,  |
 |                          | GitHub Actions).                                         | or setting up Makefiles and pre-commit hooks.                |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| setup-matt-pocock-skills | Configure this repo for the engineering skills: set up   | Run once before first use of the other engineering skills.   |
+|                          | its issue tracker, triage label vocabulary, and domain   |                                                              |
+|                          | doc layout.                                              |                                                              |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | skill-creator            | Create new skills, modify and improve existing skills,   | Use when users want to create a skill from scratch, edit, or |
 |                          | and measure skill performance.                           | optimize an existing skill, run evals to test a skill,       |
@@ -617,6 +662,10 @@ Skills: 127
 |                          |                                                          | approved", "resolve the tickets", "land the PRs", "pode      |
 |                          |                                                          | corrigir", "resolve o que foi aprovado", "implementa o que a |
 |                          |                                                          | auditoria pediu". Not for judging ...                        |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| triage                   | Move issues and external PRs through a state machine of  | Move issues and external PRs through a state machine of      |
+|                          | triage roles, categorise, verify, grill if needed, and   | triage roles, categorise, verify, grill if needed, and write |
+|                          | write agent-ready briefs.                                | agent-ready briefs.                                          |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | ui-ux-pro-max            | UI/UX design intelligence for web, mobile, and desktop.  | This skill should be used when designing, building,          |
 |                          |                                                          | reviewing, or fixing interfaces, including pages,            |
