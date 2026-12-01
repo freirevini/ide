@@ -2,7 +2,7 @@ SKILLS.txt - índice das skills desta pasta (GERADO; não edite à mão)
 Regenerar: python3 skills/scripts/skills-index.py   Conferir: python3 skills/scripts/skills-index.py --check
 Fonte: frontmatter (name, description, metadata.version) de cada skills/<nome>/SKILL.md.
 Objetivo = primeira frase da description. Contexto = trecho "Use quando / Use when / Triggers" resumido.
-Skills: 137
+Skills: 138
 
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | nome skill (versão)      | objetivo                                                 | contexto para ser utilizada (resumido)                       |
@@ -464,6 +464,13 @@ Skills: 137
 | managed-airflow-dag-     | Provides guidance for authoring Apache Airflow DAGs in   | Use when creating or extending an Airflow DAG. Don't use     |
 | authoring (1.0.1)        | Managed Service for Apache Airflow (MSAA; formerly Cloud | when authoring Python code unrelated to Airflow DAGs.        |
 |                          | Composer).                                               |                                                              |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| monit-rnf (1.1.0)        | Prepares an indicator-monitoring project for development | Use when the user says "monit-rnf", "novo projeto de         |
+|                          | with any AI IDE and guides migrating legacy monitorings  | monitoramento", "preparar ambiente do indicador", "migrar    |
+|                          | (SAS, KNIME, old Python, SQL, Excel) to conventional     | indicador legado", "adaptar monitoramento", "data de         |
+|                          | Python or Databricks PySpark notebooks.                  | referência", "execução atípica", "rodar outro período",      |
+|                          |                                                          | "migrate legacy indicator", or opens an indicators           |
+|                          |                                                          | repository in Cursor or Antigravity. Do not use ...          |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | multi-stage-dockerfile   | Create optimized multi-stage Dockerfiles for any         | Create optimized multi-stage Dockerfiles for any language or |
 |                          | language or framework                                    | framework                                                    |
