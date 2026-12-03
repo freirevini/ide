@@ -115,6 +115,12 @@
       "skillPath": "skills/python/cli-development/SKILL.md",
       "computedHash": "4e5fec888bb7c3e1f156530032ee2cc8977c2f89956b4b8e6deef353e00453bc"
     },
+    "cli-design": {
+      "source": "Michaelliv/dotskills",
+      "sourceType": "github",
+      "skillPath": "skills/cli-design/SKILL.md",
+      "computedHash": "270094a9493c7deed6fffb7c0a1f3312503a9254b4f1f7592fffe21782c8f4b1"
+    },
     "cloud-run-basics": {
       "source": "google/skills",
       "sourceType": "github",
@@ -568,12 +574,24 @@
       "skillPath": "skills/python/testing-strategy/SKILL.md",
       "computedHash": "7d867bc40632130edcdf9c5719add44f8da2f4e8f858fe73546f8cd3aaff0406"
     },
+    "textual-tui": {
+      "source": "aperepel/textual-tui-skill",
+      "sourceType": "github",
+      "skillPath": "skill/SKILL.md",
+      "computedHash": "520093fef69d4921028defd4938dbcd9292313555bc84c8f0a813071f2887c33"
+    },
     "triage": {
       "source": "mattpocock/skills",
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "sourceType": "github",
       "skillPath": "skills/engineering/triage/SKILL.md",
       "computedHash": "4342a07c9ebe0696713ec93a883c46e56503a587a34d824fabab5ca61e3bdfbb"
+    },
+    "tui-design": {
+      "source": "hyperb1iss/hyperskills",
+      "sourceType": "github",
+      "skillPath": "skills/tui-design/SKILL.md",
+      "computedHash": "7702f49b41e45560319cdb17d803e0127e6113333434b00f3238633e0ffa63a9"
     },
     "ui-ux-pro-max": {
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
