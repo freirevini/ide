@@ -10,7 +10,7 @@ Este arquivo é mantido à mão. `SKILLS.txt` continua sendo a fonte gerada e
 verificada (`python3 skills/scripts/skills-index.py --check`); ao criar, mudar
 ou remover uma skill, atualize os dois.
 
-**Total: 138 skills** (33 próprias, 105 de terceiros). Atualizado em 2026-12-01 (nova skill própria `monit-rnf`; 10 skills de terceiros: família `grilling` e skills de engenharia do mattpocock, `requirements-clarity`, `create-skill`).
+**Total: 139 skills** (34 próprias, 105 de terceiros). Atualizado em 2026-12-14 (nova skill própria `dados-angular-des`).
 
 ## Sumário
 
@@ -158,6 +158,7 @@ DataFrames, Spark, dbt, Databricks (código, compute, SQL, catálogo, IDE local 
 | `bigquery-basics` (1.0.2) | google/skills | Gerencia datasets, tabelas e jobs no BigQuery (CLI, bibliotecas cliente, IaC, MCP, IAM). | Interagir com BigQuery, rodar SQL, gerenciar recursos (datasets, tabelas, views), ingestão e análise básicas. |
 | `bigquery-bigframes` (2.0.1) | google/skills | Gera código Python com BigQuery DataFrames (BigFrames). | Padrão para qualquer tarefa de dados em Python envolvendo BigQuery: processamento, análise e machine learning. Não é para fluxos SQL-first nem para a biblioteca `google-cloud-bigquery` (use `bigquery-basics`). |
 | `bigquery-optimization` (1.1.1) | google/skills | Fluxos para otimizar ambientes BigQuery: capacidade e editions, armazenamento (particionamento, clustering, ciclo de vida, modelos de cobrança) e consultas SQL. | Otimizar custo, migrar de edition, dimensionar reservas, armazenamento lógico vs. físico, desenhar particionamento/clustering, migrar tabelas, otimizar consultas, avaliar BI Engine e índices de busca. |
+| `dados-angular-des` (1.0.0) | própria | Prepara o snapshot de dados e o pipeline de deploy de uma aplicação Angular + BFF para DES ou UAT: snapshot imutável em Parquet com `manifest.json` no GCS a partir de tabelas BigQuery e arquivos Excel/CSV, publicado gravando `LATEST` por último; portão de qualidade, batimento de somas de controle no BFF, visões agregadas em DuckDB entregues como JSON por visão com `snapshot_id`, dicionário de métricas em YAML que alimenta as ferramentas do agente Gemini (modo `ANY` com `allowed_function_names` nos passos guiados), golden dataset, cache por snapshot e streaming no Deep Chat. Só arquivos `.md`. | "dados-angular-des", "snapshot de dados", "deploy DES", "deploy UAT", "publicar snapshot", "preparar dados para o Angular", "DuckDB no BFF", "dicionário de métricas", "batimento", "golden dataset". Não é para configurar modelo Gemini (`vertex-agent-config`), otimizar query BigQuery isolada (`bigquery-optimization`), componente Angular (`angular-developer`) nem release de produção (`release`). |
 
 ## 6. Google Cloud e Gemini
 

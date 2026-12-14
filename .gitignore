@@ -4,3 +4,6 @@ __pycache__/
 # cópias de referência de terceiros sem licença (akitaonrails); não redistribuir
 skills/inbox/akita/my-skills/
 skills/inbox/akita/examples/
+
+# espelhos em pt-BR das skills próprias (só leitura/consulta local; não versionar)
+skills/*/skill-pt.md
