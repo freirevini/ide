@@ -2,7 +2,7 @@ SKILLS.txt - índice das skills desta pasta (GERADO; não edite à mão)
 Regenerar: python3 skills/scripts/skills-index.py   Conferir: python3 skills/scripts/skills-index.py --check
 Fonte: frontmatter (name, description, metadata.version) de cada skills/<nome>/SKILL.md.
 Objetivo = primeira frase da description. Contexto = trecho "Use quando / Use when / Triggers" resumido.
-Skills: 138
+Skills: 142
 
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | nome skill (versão)      | objetivo                                                 | contexto para ser utilizada (resumido)                       |
@@ -122,6 +122,9 @@ Skills: 138
 |                          | legible for the next agent (names that grep clean, why-  | behavior.                                                    |
 |                          | comments with provenance ...                             |                                                              |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| cli-design               | Review and improve CLI program design using principles   | Use when designing a new CLI, reviewing CLI UX, or fixing    |
+|                          | from clig.dev — the Command Line Interface Guidelines.   | how a command-line tool communicates with users.             |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | cloud-run-basics (1.0.1) | Manages Cloud Run services, jobs, and worker pools.      | Use when you need to deploy applications responding to HTTP  |
 |                          |                                                          | requests (services), run event-triggered or scheduled tasks  |
 |                          |                                                          | (jobs), or handle always-on pull-based background processing |
@@ -185,6 +188,13 @@ Skills: 138
 |                          |                                                          | grained control over visual elements, transitions, or        |
 |                          |                                                          | interactions. Use this for bespoke visualisations beyond     |
 |                          |                                                          | standard charting libraries, whether ...                     |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| dados-angular-des        | Prepares the data snapshot and deploy pipeline of an     | Use when the user says "dados-angular-des", "snapshot de     |
+| (1.0.0)                  | Angular + BFF app for DES/UAT.                           | dados", "deploy DES", "deploy UAT", "publicar snapshot",     |
+|                          |                                                          | "preparar dados para o Angular", "manifest.json", "LATEST",  |
+|                          |                                                          | "DuckDB no BFF", "dicionário de métricas", "ferramentas do   |
+|                          |                                                          | agente", "batimento", "golden dataset", "planilha para o     |
+|                          |                                                          | snapshot" or "data snapshot ...                              |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | databricks-ai-functions  | Use Databricks built-in AI Functions (ai_classify,       | Also covers document parsing and building custom RAG         |
 | (0.3.0)                  | ai_decide, ai_extract, ai_summarize, ai_mask,            | pipelines (parse → prep_search → index → query).             |
@@ -656,6 +666,12 @@ Skills: 138
 |                          | libraries with fixtures, parametrization, mocking,       | testing infrastructure, or implementing property-based       |
 |                          | Hypothesis property-based testing, and CI configuration. | testing.                                                     |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| textual-tui              | Build modern, interactive terminal user interfaces with  | Use when creating command-line applications, dashboard       |
+|                          | Textual.                                                 | tools, monitoring interfaces, data viewers, or any terminal- |
+|                          |                                                          | based UI. Covers architecture, widgets, layouts, styling,    |
+|                          |                                                          | event handling, reactive programming, workers for background |
+|                          |                                                          | tasks, and testing patterns.                                 |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | ticket-audit (1.0.0)     | Audits pull requests and issues before any code is       | Use when asked to audit, review, triage, validate or         |
 |                          | written or merged, on any forge (GitHub, GitLab,         | prioritize PRs or issues, to decide whether a PR is safe to  |
 |                          | Bitbucket, Azure DevOps) and with any AI.                | merge, or to process an open backlog; triggers - "audit this |
@@ -673,6 +689,13 @@ Skills: 138
 | triage                   | Move issues and external PRs through a state machine of  | Move issues and external PRs through a state machine of      |
 |                          | triage roles, categorise, verify, grill if needed, and   | triage roles, categorise, verify, grill if needed, and write |
 |                          | write agent-ready briefs.                                | agent-ready briefs.                                          |
++--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
+| tui-design               | Use this skill when designing terminal user interfaces,  | Use this skill when designing terminal user interfaces,      |
+|                          | creating TUI layouts, choosing TUI color schemes,        | creating TUI layouts, choosing TUI color schemes,            |
+|                          | implementing keyboard navigation, building terminal      | implementing keyboard navigation, building terminal          |
+|                          | dashboards, or working with any TUI framework.           | dashboards, or working with any TUI framework. Activates on  |
+|                          |                                                          | mentions of TUI design, terminal UI, Ratatui layout, Ink     |
+|                          |                                                          | components, Textual widgets, Bubbletea ...                   |
 +--------------------------+----------------------------------------------------------+--------------------------------------------------------------+
 | ui-ux-pro-max            | UI/UX design intelligence for web, mobile, and desktop.  | This skill should be used when designing, building,          |
 |                          |                                                          | reviewing, or fixing interfaces, including pages,            |
